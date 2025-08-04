@@ -1,0 +1,90 @@
+[
+  {
+    "origen": "GTQ",
+    "destino": "USD",
+    "tasa_conversion": 0.12997309556921716,
+    "monto_ingresado": 800.0,
+    "monto_convertido": 103.97847645537372,
+    "fecha_hora": "2025-05-10T21:41:30.747197"
+  },
+  {
+    "origen": "USD",
+    "destino": "GTQ",
+    "tasa_conversion": 7.6939,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 3846.9500000000003,
+    "fecha_hora": "2025-05-10T21:41:40.323690"
+  },
+  {
+    "origen": "USD",
+    "destino": "GTQ",
+    "tasa_conversion": 7.6939,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 3846.9500000000003,
+    "fecha_hora": "2025-05-10T21:45:02.051608900"
+  },
+  {
+    "origen": "USD",
+    "destino": "ARS",
+    "tasa_conversion": 1113.58,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 556790.0,
+    "fecha_hora": "2025-05-10T21:45:11.883882400"
+  },
+  {
+    "origen": "USD",
+    "destino": "KRW",
+    "tasa_conversion": 1397.8186,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 698909.3,
+    "fecha_hora": "2025-05-10T21:45:18.507515400"
+  },
+  {
+    "origen": "USD",
+    "destino": "JPY",
+    "tasa_conversion": 145.1877,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 72593.85,
+    "fecha_hora": "2025-05-10T21:45:22.394018700"
+  },
+  {
+    "origen": "USD",
+    "destino": "CNY",
+    "tasa_conversion": 7.2422,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 3621.1000000000004,
+    "fecha_hora": "2025-05-10T21:45:26.099880700"
+  },
+  {
+    "origen": "USD",
+    "destino": "TWD",
+    "tasa_conversion": 30.067,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 15033.5,
+    "fecha_hora": "2025-05-10T21:45:33.556748100"
+  },
+  {
+    "origen": "USD",
+    "destino": "AUD",
+    "tasa_conversion": 1.5591,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 779.55,
+    "fecha_hora": "2025-05-10T21:45:38.457929400"
+  },
+  {
+    "origen": "USD",
+    "destino": "GTQ",
+    "tasa_conversion": 7.6708,
+    "monto_ingresado": 500.0,
+    "monto_convertido": 3835.4,
+    "fecha_hora": "2025-08-03T20:32:46.199767700"
+  },
+  {
+    "origen": "USD",
+    "destino": "ARS",
+    "tasa_conversion": 1361.33,
+    "monto_ingresado": 300.0,
+    "monto_convertido": 408399.0,
+    "fecha_hora": "2025-08-03T20:32:56.694102"
+  }
+]
